@@ -1,0 +1,9 @@
+.backred {
+    background-color: red;
+    color: white;
+    padding: 20px;
+    width: 350px;
+    margin: 20px auto;
+    border-radius: 10px;
+    text-align: center;
+  }

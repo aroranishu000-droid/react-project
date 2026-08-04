@@ -1,0 +1,27 @@
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f5f5f5;
+}
+
+.navbar{
+  box-shadow:0 2px 10px rgba(0,0,0,.2);
+}
+
+.navbar-brand{
+  font-size:28px;
+  font-weight:bold;
+}
+
+.nav-link{
+  font-size:18px;
+  margin-left:15px;
+}
+
+.nav-link:hover{
+  color:#ffc107 !important;
+}
+
+section{
+  padding:70px 0;
+}
