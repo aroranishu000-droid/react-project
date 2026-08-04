@@ -377,7 +377,7 @@ function DashboardStudent() {
 
 
             
-<h1 align="center">Student Dashboard</h1>
+<h1 ali="center">Student Dashboard</h1>
         
 
           <Table hover responsive className="custom-table">
