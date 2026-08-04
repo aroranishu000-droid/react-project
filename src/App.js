@@ -13,7 +13,7 @@ import Dashboardteacher from "./DashboardTeacher";
 function App() {
   return (
     <>
-    <BrowserRouter>
+    <BrowserRouter>p
       <Mynavbar />
 
       <Routes>

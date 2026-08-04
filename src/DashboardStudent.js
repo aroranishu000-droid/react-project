@@ -372,7 +372,7 @@ function DashboardStudent() {
     variant="success"
     onClick={() => navigate("/dashboardcard")}
   
-    🪪 Card View
+    🪪 Card Viewgit diff
   </Button> */}
 
 
