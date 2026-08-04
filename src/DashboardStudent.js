@@ -25,7 +25,6 @@ function DashboardStudent() {
   
   const [age, setAge] = useState("")
   const [isEdit, setIsEdit] = useState(false);
-  
 
 
   //put api
@@ -372,13 +371,13 @@ function DashboardStudent() {
   <Button
     variant="success"
     onClick={() => navigate("/dashboardcard")}
-  >
+  
     🪪 Card View
   </Button> */}
 
 
             
-
+<h1 align="center">Student Dashboard</h1>
         
 
           <Table hover responsive className="custom-table">
