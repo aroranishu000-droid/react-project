@@ -3,11 +3,29 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Card from "react-bootstrap/Card";
 import Button from "react-bootstrap/Button";
-
+import Child from "./Child";
+import { useState,useCallback } from "react";
 function About() {
+  const [count, setCount] = useState(0);
+
+  <h1>hi</h1>
+
+  // const showData = () => {
+  //   console.log("Hello");
+  // };
+  const showData = useCallback(() => {
+    console.log("Hello");
+  }, []);
   return (
     <>
       {/* Hero Section */}
+      <h2>Count: {count}</h2>
+
+<button onClick={() => setCount(count + 1)}>
+  Increment
+</button>
+
+<Child showMessage={showData} />
       <div
         className="text-white text-center py-5"
         style={{
