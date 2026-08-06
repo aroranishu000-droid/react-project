@@ -15,7 +15,7 @@ function About() {
         }}
       >
         <Container>
-          <h1 className="display-2 fw-bold">About Tech Academy</h1>
+          <h1 className="displa`=y-2 fw-bold">About Tech Academy</h1>
 
           <p className="lead fs-4">
             Learn Today • Build Tomorrow • Achieve Your Dream Career
